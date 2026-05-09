@@ -1,0 +1,255 @@
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+
+    color: rgb(4, 4, 0);
+}
+
+.container {
+    width: 92%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #b3fe03;
+    text-align: center;
+}
+
+h2 {
+    color: #01fbde;
+    text-align: center;
+}
+
+form {
+    background: rgb(109, 245, 163);
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(5, 5, 5, 0.563);
+
+    width: 100%;
+
+    margin-bottom: 30px;
+
+    box-sizing: border-box;
+}
+
+form input,
+form select,
+textarea,
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+button {
+    background: #2546eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.delete-btn {
+    background: #ea9494;
+    color: rgb(236, 135, 135);
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 10px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    padding: 0;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.search-bar input {
+    width: 320px;
+    padding: 12px;
+
+    border-radius: 10px;
+    border: none;
+
+    font-size: 15px;
+
+    background: rgba(255,255,255,0.9);
+}
+
+.search-bar button {
+    width: 140px;
+    padding: 12px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(162, 247, 144,0);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+th {
+    background: #b3d0f6;
+    color: #334155;
+    text-align: left;
+    padding: 14px;
+}
+
+td {
+    padding: 14px;
+    border-top: 1px solid #e5e7eb;
+}
+
+tr:hover {
+    filter: brightness(1.08);
+    transition: 0.2s;
+}
+
+.status-Applied {
+    color: #2563eb;
+}
+
+.status-OA {
+    color: #ea580c;
+}
+
+.status-Interview {
+    color: #9333ea;
+}
+
+.status-Offer {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.status-Rejected {
+    color: #dc2626;
+}
+
+.row-Applied {
+    background: rgba(250, 146, 0, 0.5);
+}
+
+.row-OA {
+    background: rgba(252, 252, 1, 0.5);
+}
+
+.row-Interview {
+    background: rgba(172, 251, 1, 0.5);
+}
+
+.row-Offer {
+    background: rgba(1, 253, 5, 0.5);
+}
+
+.row-Rejected {
+    background: rgba(252, 0, 0, 0.5);
+}
+
+section {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+.top-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.left-panel {
+    flex: 1;
+}
+
+.left-panel form {
+    width: 100%;
+}
+
+.right-panel {
+    flex: 1;
+    color: white;
+}
+
+#topApps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.priority-card {
+    background: rgba(179, 254, 3, 0.12);
+
+    backdrop-filter: blur(10px);
+
+    padding: 18px;
+
+    border-radius: 14px;
+
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+
+    border: 1px solid rgba(179,254,3,0.2);
+}
+
+.priority-card h3 {
+    margin: 0 0 10px 0;
+
+    color: #b3fe03;
+}
+
+.priority-card p {
+    margin: 4px 0;
+}
+
